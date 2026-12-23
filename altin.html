@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İrrasyonel Sayılar - Altın Oran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html"><img src="logo.svg" alt="İrrasyonel Sayılar logosu: kök işareti, 2 rakamı ve üç nokta"></a>
+    <div>
+      <h1>İrrasyonel Sayılar</h1>
+      <p>Ortaya çıkışı ve matematikteki yeri</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="irrasyonel.html">İrrasyonel Sayılar</a>
+    <a href="kok2.html">√2</a>
+    <a href="pi.html">π</a>
+    <a href="e.html">e</a>
+    <a href="altin.html" class="aktif">Altın Oran</a>
+  </nav>
+
+  <main>
+    <h2>Altın Oran</h2>
+    <p>Altın oran, (1 + √5) / 2 sayısıdır. Değeri yaklaşık 1,6180339887 olan bu sayı irrasyoneldir. Bir doğru parçasını öyle ikiye böleriz ki, tamamının uzun parçaya oranı, uzun parçanın kısa parçaya oranına eşit olur.</p>
+
+    <div class="yuzler">
+      <input type="radio" name="yuz-altin" id="on-altin" class="r-on" checked>
+      <input type="radio" name="yuz-altin" id="arka-altin" class="r-arka">
+
+      <section class="on">
+
+    <figure>
+      <img src="altin.svg" alt="Uzun kenarı 161,8 kısa kenarı 100 olan dikdörtgenin içinde, soldan başlayıp küçülen kareler: 100, 61,8, 38,2, 23,6 ve 14,6 kenarlı.">
+      <figcaption><strong>Şekil 7.</strong> Uzun kenarı kısa kenarının 1,618 katı olan dikdörtgenden bir kare çıkarılınca kalan dikdörtgen de aynı oranda olur. Bu işlem tekrarlandıkça karelerin kenarları 100, 61,8, 38,2, 23,6, 14,6 şeklinde küçülür.</figcaption>
+    </figure>
+
+    <h2>Keşfedilişi</h2>
+    <ul>
+      <li>Yaklaşık MÖ 300'de Öklid, Elemanlar kitabında bu bölmeyi "dış ve orta oran" olarak tanımladı ve düzgün beşgen çiziminde kullandı. Öklid "altın" adını kullanmadı.</li>
+      <li>1202'de Fibonacci'nin Liber Abaci kitabında, doğruyu bu oranda bölen problemler yer alır. Aynı kitapla Fibonacci dizisi de Avrupa'ya tanıtıldı.</li>
+      <li>1509'da Luca Pacioli "İlahi Oran" adlı kitabında bu oranı anlattı. Oranın kesir olamayacağını ispatsız söyledi.</li>
+      <li>1597'de Mästlin, Kepler'e yazdığı mektupta uzun parçanın yaklaşık 0,6180340 olduğunu verdi. Bu, bilinen ilk ondalık hesaptır.</li>
+      <li>1609'da Kepler, Fibonacci dizisinde ardışık terimlerin oranının bu sayıya yaklaştığını yazdı.</li>
+      <li>"Altın bölüm" adı çok daha sonra yaygınlaştı. Bilinen ilk kullanımı Martin Ohm'un 1835 civarındaki kitabındadır.</li>
+    </ul>
+
+    <h2>Neden İrrasyoneldir?</h2>
+    <p>Oran x ise <span class="f">x² = x + 1</span> olur ve x = (1 + √5) / 2 çıkar. x rasyonel olsaydı √5 = 2x − 1 de rasyonel olurdu. Oysa √5 irrasyoneldir, bunu √2'ye benzer bir yöntemle gösterebiliriz. Demek ki altın oran irrasyoneldir.</p>
+
+    <h2>Matematikteki Yeri</h2>
+    <ul>
+      <li><strong>Cebir:</strong> x² − x − 1 = 0 denkleminin pozitif çözümüdür, yani cebirsel bir sayıdır.</li>
+      <li><strong>Fibonacci dizisi:</strong> 1, 1, 2, 3, 5, 8, 13, 21... dizisinde ardışık terimlerin oranı altın orana yaklaşır. Örneğin 21/13 yaklaşık 1,615'tir.</li>
+      <li><strong>Geometri:</strong> Düzgün beşgenin köşegeninin kenarına oranı altın orandır.</li>
+      <li><strong>Özel bir özellik:</strong> 1/φ = φ − 1 olur. Yani altın oranın çarpmaya göre tersi, kendisinden tam 1 eksiktir.</li>
+    </ul>
+    <div class="bilgi">
+      <p><strong>Dikkat:</strong> Altın oranın sanatta ve doğada sürekli görüldüğüne dair popüler iddiaların çoğu kanıtlanmış değildir. Bu sayfada yalnızca matematiksel özellikleri anlattım.</p>
+    </div>
+      </section>
+
+      <section class="arka">
+        <h2>Arka yüz: Altın oranın önemli formülleri</h2>
+        <p>Resimlere tıklayarak ayrıntıları görebilirsiniz.</p>
+      <details>
+        <summary><img src="formul-altin-deger.png" alt="fi eşittir 1 artı kök 5 bölü 2, yaklaşık 1,618"></summary>
+        <h3>Değeri: <span class="f">φ = (1 + √5) / 2</span></h3>
+        <p>Bir doğru parçasını iki parçaya bölelim: uzun parça a, kısa parça b olsun. Bölme öyle olsun ki tamamının uzun parçaya oranı, uzun parçanın kısa parçaya oranına eşit olsun: <span class="f">(a + b) / a = a / b</span>.</p>
+        <p>Bu oranı x = a/b diye yazarsak <span class="f">(x + 1) / x = x</span> olur, yani <span class="f">x² = x + 1</span>. Bu denklemin pozitif çözümü <span class="f">x = (1 + √5) / 2 ≈ 1,618</span>'dir. √5 irrasyonel olduğu için altın oran da irrasyoneldir.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-altin-denklem.png" alt="fi kare eşittir fi artı 1"></summary>
+        <h3>Özelliği: <span class="f">φ² = φ + 1</span></h3>
+        <p>Altın oranın karesi, kendisinden tam 1 fazladır: <span class="f">1,618² ≈ 2,618</span> ve <span class="f">1,618 + 1 = 2,618</span>.</p>
+        <p>Aynı denklemi φ'ye bölersek <span class="f">φ = 1 + 1/φ</span> çıkar, yani <span class="f">1/φ = φ − 1 ≈ 0,618</span> olur. Altın oranın tersi, kendisinden 1 eksiktir. Başka hiçbir pozitif sayıda bu özellik yoktur.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-altin-fib.png" alt="Fibonacci dizisinde ardışık iki terimin oranı fi sayısına yaklaşır"></summary>
+        <h3>Fibonacci dizisi ve φ</h3>
+        <p>Fibonacci dizisinde her terim önceki ikisinin toplamıdır: 1, 1, 2, 3, 5, 8, 13, 21, 34, 55... Ardışık terimlerin oranına bakalım: <span class="f">21/13 ≈ 1,615</span>, <span class="f">34/21 ≈ 1,619</span>, <span class="f">55/34 ≈ 1,618</span>.</p>
+        <p>Oran bir aşağı bir yukarı sallanarak altın orana yaklaşır. Bu ilişkiyi Kepler 1609'da yazdı.</p>
+      </details>
+
+      </section>
+      <label class="sayfa-cevir cevir-kullanim" for="arka-altin" aria-label="Kullanımlar yüzüne geç"></label>
+      <label class="sayfa-cevir cevir-kesif" for="on-altin" aria-label="Keşif yüzüne geç"></label>
+    </div>
+
+    <details class="kaynakca">
+      <summary>Kaynaklar</summary>
+      <p> MacTutor History of Mathematics, "The Golden ratio"; Wikipedia, "Golden ratio".</p>
+    </details>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 İrrasyonel Sayılar | Web Teknolojileri Dönem Ödevi</p>
+    <p><a href="iletisim.html">İletişim</a></p>
+  </footer>
+
+  <div class="alt-menu">
+    <details>
+      <summary>Menü</summary>
+      <div class="liste">
+        <a href="index.html">Ana sayfa</a>
+        <a href="irrasyonel.html">İrrasyonel sayılar</a>
+        <div class="hizli">
+          <a href="pi.html">π</a>
+          <a href="e.html">e</a>
+          <a href="kok2.html">√2</a>
+          <a href="altin.html">Altın Oran</a>
+        </div>
+      </div>
+    </details>
+  </div>
+
+</body>
+</html>

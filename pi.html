@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İrrasyonel Sayılar - π</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html"><img src="logo.svg" alt="İrrasyonel Sayılar logosu: kök işareti, 2 rakamı ve üç nokta"></a>
+    <div>
+      <h1>İrrasyonel Sayılar</h1>
+      <p>Ortaya çıkışı ve matematikteki yeri</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="irrasyonel.html">İrrasyonel Sayılar</a>
+    <a href="kok2.html">√2</a>
+    <a href="pi.html" class="aktif">π</a>
+    <a href="e.html">e</a>
+    <a href="altin.html">Altın Oran</a>
+  </nav>
+
+  <main>
+    <h2>π Sayısı</h2>
+    <p>π (pi), bir dairenin çevresinin çapına oranıdır. Değeri yaklaşık 3,14159... şeklindedir. Hem irrasyonel hem de aşkın bir sayıdır.</p>
+
+    <div class="yuzler">
+      <input type="radio" name="yuz-pi" id="on-pi" class="r-on" checked>
+      <input type="radio" name="yuz-pi" id="arka-pi" class="r-arka">
+
+      <section class="on">
+
+    <h2>Keşfedilişi</h2>
+    <p>3.000 ile 4.000 yıl önce insanlar π için deneme yanılmayla bulunmuş kaba değerler kullandı. İlk sistemli yöntem çokgenlerle hesaptı: Yaklaşık MÖ 250'de Arşimet dairenin içine ve dışına çokgenler çizdi. Kenar sayısını 96'ya kadar artırarak π'nin 223/71 ile 22/7 arasında olduğunu gösterdi. Çinli Liu Hui benzer bir yöntem kullandı. Yaklaşık MS 480'de Zu Chongzhi π'yi 7 basamağa kadar doğru buldu ve 355/113 kesrini önerdi. Bu rekor yaklaşık 800 yıl kırılmadı.</p>
+    <p>17. yüzyılda kalkülüsün gelişmesiyle π, çokgen çizmeden de hesaplanabilir hâle geldi. Bunlardan biri, Madhava'nın ve sonradan Avrupa'da Gregory ile Leibniz'in bulduğu sonsuz toplamdır. "Madhava-Leibniz serisi" diye anılır (formülü arka yüzde).</p>
+
+    <figure>
+      <img src="pi-cokgen.svg" alt="Bir çember ve onun içine ile dışına çizilmiş iki düzgün altıgen. İçteki altıgenin çevresi 480, dıştakinin 554,3, çemberin çapı 160.">
+      <figcaption><strong>Şekil 5.</strong> Arşimet'in yöntemi: İçteki altıgenin çevresi çemberden kısa, dıştakinin çevresi ise uzundur. Çap 160 iken bu çevreler 480 ve 554,3 olduğundan π, 3 ile 3,46 arasında bulunur. Arşimet kenar sayısını 96'ya çıkararak aralığı 223/71 ile 22/7 arasına daralttı.</figcaption>
+    </figure>
+
+    <details>
+      <summary>Zaman çizelgesini göster</summary>
+    <table>
+      <tr>
+        <th>Yıl</th>
+        <th>Kim</th>
+        <th>Ne yaptı?</th>
+      </tr>
+      <tr>
+        <td>MÖ 250 civarı</td>
+        <td>Arşimet</td>
+        <td>96 kenarlı çokgenle π'yi iki sınır arasına aldı</td>
+      </tr>
+      <tr>
+        <td>MS 480 civarı</td>
+        <td>Zu Chongzhi</td>
+        <td>7 basamak doğru değer, 355/113 kesri</td>
+      </tr>
+      <tr>
+        <td>1424</td>
+        <td>Cemşid el-Kâşî</td>
+        <td>π'yi 16 basamağa kadar hesapladı</td>
+      </tr>
+      <tr>
+        <td>16. yüzyıl</td>
+        <td>Ludolph van Ceulen</td>
+        <td>Çokgen yöntemiyle 35 basamağa ulaştı</td>
+      </tr>
+      <tr>
+        <td>1706</td>
+        <td>William Jones</td>
+        <td>π sembolünü ilk kez kullandı</td>
+      </tr>
+      <tr>
+        <td>1748</td>
+        <td>Euler</td>
+        <td>Kitabında π sembolünü kullanarak yaygınlaştırdı</td>
+      </tr>
+      <tr>
+        <td>1760'lar</td>
+        <td>Lambert</td>
+        <td>π'nin irrasyonel olduğunu kanıtladı</td>
+      </tr>
+      <tr>
+        <td>1882</td>
+        <td>Lindemann</td>
+        <td>π'nin aşkın olduğunu kanıtladı</td>
+      </tr>
+      <tr>
+        <td>1949</td>
+        <td>ENIAC bilgisayarı</td>
+        <td>İlk elektronik hesap, 2.037 basamak</td>
+      </tr>
+    </table>
+    </details>
+
+    <h2>Matematikteki Yeri</h2>
+    <ul>
+      <li><strong>Geometri:</strong> Dairenin çevresi 2πr, alanı πr² ile hesaplanır. Küre ve silindir formüllerinde de π vardır.</li>
+      <li><strong>Trigonometri:</strong> Sinüs ve kosinüs fonksiyonları 2π aralıkla kendini tekrar eder.</li>
+      <li><strong>Sonsuz seriler:</strong> Euler 1735'te tam sayıların karelerinin terslerinin toplamının π²/6'ya eşit olduğunu gösterdi. Alakasız görünen bir toplamda π'nin çıkması şaşırtıcıydı.</li>
+      <li><strong>Daireyi kareleştirme:</strong> Lindemann 1882'de π'nin aşkın olduğunu gösterdi. Böylece bir dairenin alanına eşit alanlı kareyi cetvel ve pergelle çizmenin imkânsız olduğu kesinleşti.</li>
+      <li><strong>Hesaplama:</strong> Bugün π, bilgisayarlarla trilyonlarca basamağa kadar hesaplanıyor. Bu daha çok süper bilgisayarları ve algoritmaları test etmek için yapılıyor.</li>
+    </ul>
+      </section>
+
+      <section class="arka">
+        <h2>Arka yüz: π'nin önemli formülleri</h2>
+        <p>Resimlere tıklayarak ayrıntıları görebilirsiniz.</p>
+      <details>
+        <summary><img src="formul-pi-tanim.png" alt="π eşittir çevre bölü çap"></summary>
+        <h3>Tanım: <span class="f">π = C / d</span></h3>
+        <p>Bir dairenin çevresini (C) çapına (d) böldüğünde, daire küçük de olsa büyük de olsa hep aynı sayıyı elde edersin. Bu sayı π'dir. Örneğin çapı 10 cm olan bir dairenin çevresi yaklaşık 31,4 cm'dir.</p>
+        <p>π, bir oran olduğu için birimi yoktur. Harfin Yunanca "çevre" anlamına gelen sözcüğün ilk harfinden geldiği söylenir. Sembolü 1706'da William Jones kullandı, 1748'de Euler yaygınlaştırdı.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-pi-cevre-alan.png" alt="C eşittir 2 pi r ve A eşittir pi r kare"></summary>
+        <h3>Çevre ve alan: <span class="f">C = 2πr, A = πr²</span></h3>
+        <p>Burada r yarıçaptır, yani çapın yarısı. Çap 2r olduğu için tanımdan <span class="f">C = π × 2r = 2πr</span> çıkar.</p>
+        <p>Alan için bir daireyi pizza dilimleri gibi kesip dilimleri yan yana dizersen yaklaşık bir dikdörtgen elde edersin. Uzunluğu çevrenin yarısı (πr), yüksekliği r olur. Alanı πr × r = πr² eder.</p>
+        <p>Örnek: r = 5 için çevre yaklaşık 31,4 ve alan yaklaşık 78,5 olur.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-pi-arsimet.png" alt="223 bölü 71 küçüktür pi küçüktür 22 bölü 7"></summary>
+        <h3>Arşimet'in aralığı: 223/71 < π < 22/7</h3>
+        <p>Arşimet, MÖ 250 civarında dairenin içine ve dışına düzgün çokgenler çizdi. Kenar sayısı arttıkça çokgenlerin çevresi dairenin çevresine yaklaşır. 96 kenarlı çokgenlere kadar giderek π'yi iki kesir arasına aldı.</p>
+        <p>Ondalık olarak <span class="f">223/71 ≈ 3,1408</span> ve <span class="f">22/7 ≈ 3,1429</span>'dur. Yani π'nin 3,14 olduğu kesindir. 22/7 sık kullanılan bir yaklaşık değerdir, π'ye tam eşit değildir. Şekil 5'te bu yöntemin altıgenle gösterimi var.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-pi-seri.png" alt="pi bölü 4 eşittir 1 eksi 1/3 artı 1/5 eksi 1/7 ve böyle devam eder"></summary>
+        <h3>Madhava–Leibniz serisi</h3>
+        <p>Tek sayıların terslerini sırayla artı ve eksi işaretiyle topluyorsun: <span class="f">1 − 1/3 + 1/5 − 1/7 ...</span> Sonsuza kadar sürünce toplam π/4'e yaklaşır. Bu yüzden toplamı 4 ile çarpınca π çıkar.</p>
+        <p>İlk terimlerle denersek: <span class="f">4 × 1 = 4</span>, <span class="f">4 × (1 − 1/3) ≈ 2,67</span>, <span class="f">4 × (1 − 1/3 + 1/5) ≈ 3,47</span>. Sonuç π'nin etrafında bir aşağı bir yukarı gidip gelir.</p>
+        <p>Bu seri çok yavaş yaklaşır. İlk 1.000 terimle 3,1406, ilk 1.000.000 terimle 3,1415917 bulunur (<span class="f">π = 3,1415927</span>). Yani bir milyon terim bile virgülden sonra sadece 5 basamağı doğru verir.</p>
+        <p>Seriyi Hintli matematikçi Madhava (14. yüzyıl) bulmuş, Avrupa'da 17. yüzyılda Gregory ve Leibniz yeniden bulmuştur.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-pi-basel.png" alt="1 artı 1/4 artı 1/9 artı 1/16 ve böyle devam eden toplam pi kare bölü 6 eder"></summary>
+        <h3>Basel problemi</h3>
+        <p>Tam sayıların karelerinin terslerini topluyorsun: <span class="f">1 + 1/4 + 1/9 + 1/16 + ...</span> Euler 1735'te toplamın <span class="f">π²/6 ≈ 1,6449</span> olduğunu gösterdi.</p>
+        <p>Bu sonuç şaşırtıcıdır, çünkü toplamda daireyle ilgili hiçbir şey yok ama π çıkıyor. Bu, π'nin sadece geometride değil, sayılar kuramında da önemli olduğunu gösterir. Problem "Basel problemi" diye anılır.</p>
+      </details>
+
+      </section>
+      <label class="sayfa-cevir cevir-kullanim" for="arka-pi" aria-label="Kullanımlar yüzüne geç"></label>
+      <label class="sayfa-cevir cevir-kesif" for="on-pi" aria-label="Keşif yüzüne geç"></label>
+    </div>
+
+    <details class="kaynakca">
+      <summary>Kaynaklar</summary>
+      <p> MacTutor History of Mathematics, "A history of Pi"; Wikipedia, "Chronology of computation of π"; Princeton University Press, John Stillwell, "Pi Day"; Perimeter Institute, π tarihi yazısı; Scientific American, "The Long Search for the Value of Pi".</p>
+    </details>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 İrrasyonel Sayılar | Web Teknolojileri Dönem Ödevi</p>
+    <p><a href="iletisim.html">İletişim</a></p>
+  </footer>
+
+  <div class="alt-menu">
+    <details>
+      <summary>Menü</summary>
+      <div class="liste">
+        <a href="index.html">Ana sayfa</a>
+        <a href="irrasyonel.html">İrrasyonel sayılar</a>
+        <div class="hizli">
+          <a href="pi.html">π</a>
+          <a href="e.html">e</a>
+          <a href="kok2.html">√2</a>
+          <a href="altin.html">Altın Oran</a>
+        </div>
+      </div>
+    </details>
+  </div>
+
+</body>
+</html>

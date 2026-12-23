@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İrrasyonel Sayılar - e</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html"><img src="logo.svg" alt="İrrasyonel Sayılar logosu: kök işareti, 2 rakamı ve üç nokta"></a>
+    <div>
+      <h1>İrrasyonel Sayılar</h1>
+      <p>Ortaya çıkışı ve matematikteki yeri</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="irrasyonel.html">İrrasyonel Sayılar</a>
+    <a href="kok2.html">√2</a>
+    <a href="pi.html">π</a>
+    <a href="e.html" class="aktif">e</a>
+    <a href="altin.html">Altın Oran</a>
+  </nav>
+
+  <main>
+    <h2>e Sayısı</h2>
+    <p>e sayısı yaklaşık 2,71828'dir. Hem irrasyonel hem de aşkın bir sayıdır. Büyüme, azalma ve logaritma gibi konularda sürekli karşımıza çıkar.</p>
+
+    <div class="yuzler">
+      <input type="radio" name="yuz-e" id="on-e" class="r-on" checked>
+      <input type="radio" name="yuz-e" id="arka-e" class="r-arka">
+
+      <section class="on">
+
+    <h2>Keşfedilişi</h2>
+    <p>Hikâye İskoç matematikçi John Napier ile başlar. Napier 1614'te logaritmayı tanıttı. Büyük sayılarla yapılan çarpmaları toplamaya çevirdiği için hesabı çok kolaylaştırıyordu. 1618'de yayımlanan bir logaritma çalışmasının ekindeki tabloda e ile ilgili ilk izler görülür.</p>
+    <p>e sayısının asıl keşfi 1683'te İsviçreli Jacob Bernoulli'ye atfedilir. Bernoulli bileşik faiz problemiyle uğraşıyordu. Bankada 1 lira var ve yıllık faiz %100 olsun. Faiz yılda bir kez eklenirse yıl sonunda 2 lira olur. Faiz daha sık eklenirse para biraz daha artar. Faizi sürekli ekleyince para sonsuza gitmez, belli bir sayıya yaklaşır. Bu sayı e'dir.</p>
+    <div class="bilgi">
+      <p><strong>Formül:</strong> (1 + 1/n)<sup>n</sup> ifadesi, n sonsuza giderken e sayısına yaklaşır (resimli formülü arka yüzde).</p>
+    </div>
+    <p>Bu sayıyı e harfiyle gösteren kişi Leonhard Euler'dir. Notasyon ilk olarak 1731'de Euler'in Goldbach'a yazdığı bir mektupta görülür. Euler e'nin irrasyonel olduğunu 1737'de gösterdi, Lambert 1760'larda sağlam bir kanıt yayımladı. Aşkın olduğunu ise Hermite 1873'te kanıtladı.</p>
+
+    <figure>
+      <img src="e-barlar.svg" alt="Beş sütun: faiz yılda 1, 2, 4, 12 ve 365 kez eklendiğinde 1 liranın yıl sonundaki değeri. Değerler 2,0000, 2,2500, 2,4414, 2,6130 ve 2,7146. Son sütun e sayısı olan 2,7183.">
+      <figcaption><strong>Şekil 6.</strong> Yıllık %100 faizle 1 lira, faiz yılda bir kez eklenirse 2 lira, ay ay eklenirse yaklaşık 2,613, her gün eklenirse yaklaşık 2,715 olur. Ekleme sıklığı sonsuza giderken değer e ≈ 2,71828'e yaklaşır.</figcaption>
+    </figure>
+
+    <details>
+      <summary>Zaman çizelgesini göster</summary>
+    <table>
+      <tr>
+        <th>Yıl</th>
+        <th>Kim</th>
+        <th>Ne oldu?</th>
+      </tr>
+      <tr>
+        <td>1614</td>
+        <td>Napier</td>
+        <td>Logaritmayı tanıttı</td>
+      </tr>
+      <tr>
+        <td>1683</td>
+        <td>Jacob Bernoulli</td>
+        <td>Bileşik faiz problemiyle e'nin limitini buldu</td>
+      </tr>
+      <tr>
+        <td>1731</td>
+        <td>Euler</td>
+        <td>e notasyonunu mektubunda kullandı</td>
+      </tr>
+      <tr>
+        <td>1737</td>
+        <td>Euler</td>
+        <td>e'nin irrasyonel olduğunu gösterdi</td>
+      </tr>
+      <tr>
+        <td>1760'lar</td>
+        <td>Lambert</td>
+        <td>İrrasyonelliğin sağlam kanıtını yayımladı</td>
+      </tr>
+      <tr>
+        <td>1873</td>
+        <td>Hermite</td>
+        <td>e'nin aşkın olduğunu kanıtladı</td>
+      </tr>
+    </table>
+    </details>
+
+    <h2>Matematikteki Yeri</h2>
+    <ul>
+      <li><strong>Kalkülüs:</strong> e<sup>x</sup> fonksiyonunun türevi kendisidir. Bu özelliğe sahip tek fonksiyon ailesi budur. Bu yüzden diferansiyel denklemlerde sürekli kullanılır.</li>
+      <li><strong>Doğal logaritma:</strong> e tabanındaki logaritmaya doğal logaritma (ln) denir.</li>
+      <li><strong>Büyüme ve azalma:</strong> Bileşik faiz, nüfus artışı ve radyoaktif bozunma e ile modellenir.</li>
+      <li><strong>Sonsuz seri:</strong> Euler, e'nin faktöriyellerin terslerinin toplamına eşit olduğunu gösterdi (formülü arka yüzde).</li>
+      <li><strong>Olasılık:</strong> Bernoulli ve Montmort'un incelediği "şapka problemi" gibi sayma problemlerinin yanıtında 1/e çıkar.</li>
+      <li><strong>Euler özdeşliği:</strong> Tek bir eşitlik e, π, i, 1 ve 0 sayılarını birbirine bağlar (formülü arka yüzde).</li>
+    </ul>
+      </section>
+
+      <section class="arka">
+        <h2>Arka yüz: e'nin önemli formülleri</h2>
+        <p>Resimlere tıklayarak ayrıntıları görebilirsiniz.</p>
+      <details>
+        <summary><img src="formul-e-limit.png" alt="e eşittir n sonsuza giderken 1 artı 1 bölü n üssü n nin limiti"></summary>
+        <h3>Tanım: <span class="f">e = lim (1 + 1/n)ⁿ</span></h3>
+        <p>Bankada 1 lira var ve yıllık faiz %100 olsun. Faiz yılda 1 kez eklenirse 2 lira olur. Yılda n kez eklenirse her ekleme 1/n oranında olur ve yıl sonunda <span class="f">(1 + 1/n)ⁿ</span> lira olur.</p>
+        <p>n = 1 için 2, n = 2 için 2,25, n = 12 için yaklaşık 2,613, n = 365 için yaklaşık 2,715. n sonsuza giderken değer e ≈ 2,71828'e yaklaşır, sonsuza gitmez. Şekil 6'daki sütunlar bunu gösteriyor. Bernoulli bu limiti 1683'te inceledi.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-e-seri.png" alt="e eşittir 1 artı 1/1 faktöriyel artı 1/2 faktöriyel artı 1/3 faktöriyel ve böyle devam eder"></summary>
+        <h3>Faktöriyel serisi</h3>
+        <p>k! (k faktöriyel), 1'den k'ya kadar sayıların çarpımıdır: <span class="f">3! = 1 × 2 × 3 = 6</span>. 0! = 1 kabul edilir.</p>
+        <p>Terimleri toplarsak: <span class="f">1 + 1 + 0,5 + 0,1667 + 0,0417 + ...</span> Bu seri limitten çok daha hızlı yaklaşır. Sadece ilk 8 terim (1'den 1/7!'e kadar) 2,71825 verir, e = 2,71828'dir.</p>
+        <p>Seriyi Euler gösterdi.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-e-turev.png" alt="e üssü x in türevi yine e üssü x tir"></summary>
+        <h3>Türev: <span class="f">(e^x)' = e^x</span></h3>
+        <p>Türev, bir fonksiyonun herhangi bir noktadaki eğimini (değişim hızını) verir. e^x fonksiyonunda her noktadaki eğim, o noktadaki fonksiyon değerine eşittir. Örneğin x = 0 için değer 1 ve eğim de 1'dir.</p>
+        <p>Bu özellik e^x fonksiyonunu özel yapar. Nüfus artışı veya radyoaktif bozunma gibi "değişim miktarı, mevcut miktarla orantılı" olan olaylar bu yüzden e ile yazılır.</p>
+      </details>
+
+      <details>
+        <summary><img src="formul-e-euler.png" alt="e üssü i pi artı 1 eşittir 0"></summary>
+        <h3>Euler özdeşliği: <span class="f">e^(iπ) + 1 = 0</span></h3>
+        <p>Bu eşitlikte e, π, i, 1 ve 0 sayıları bir arada geçer. Burada i, karesi −1 olan sanal birimdir.</p>
+        <p>Nereden geldiğine kısa bakış: Euler formülü <span class="f">e^(ix) = cos x + i sin x</span>'tir. x = π yazarsak <span class="f">cos π = −1</span> ve <span class="f">sin π = 0</span> olduğundan <span class="f">e^(iπ) = −1</span> çıkar. Her iki tarafa 1 eklersek <span class="f">e^(iπ) + 1 = 0</span> olur.</p>
+      </details>
+
+      </section>
+      <label class="sayfa-cevir cevir-kullanim" for="arka-e" aria-label="Kullanımlar yüzüne geç"></label>
+      <label class="sayfa-cevir cevir-kesif" for="on-e" aria-label="Keşif yüzüne geç"></label>
+    </div>
+
+    <details class="kaynakca">
+      <summary>Kaynaklar</summary>
+      <p> MacTutor History of Mathematics, "The number e"; MAA (Mathematical Association of America), Napier ve Euler'in e'si üzerine yazılar; Brilliant.org, "The Discovery of the Number e"; Baeldung, "Euler's number".</p>
+    </details>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 İrrasyonel Sayılar | Web Teknolojileri Dönem Ödevi</p>
+    <p><a href="iletisim.html">İletişim</a></p>
+  </footer>
+
+  <div class="alt-menu">
+    <details>
+      <summary>Menü</summary>
+      <div class="liste">
+        <a href="index.html">Ana sayfa</a>
+        <a href="irrasyonel.html">İrrasyonel sayılar</a>
+        <div class="hizli">
+          <a href="pi.html">π</a>
+          <a href="e.html">e</a>
+          <a href="kok2.html">√2</a>
+          <a href="altin.html">Altın Oran</a>
+        </div>
+      </div>
+    </details>
+  </div>
+
+</body>
+</html>

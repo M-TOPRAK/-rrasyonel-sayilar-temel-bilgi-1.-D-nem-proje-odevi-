@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İrrasyonel Sayılar - Ortaya Çıkışı ve Örnekler</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html"><img src="logo.svg" alt="İrrasyonel Sayılar logosu: kök işareti, 2 rakamı ve üç nokta"></a>
+    <div>
+      <h1>İrrasyonel Sayılar</h1>
+      <p>Ortaya çıkışı ve matematikteki yeri</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="index.html">Ana Sayfa</a>
+    <a href="irrasyonel.html" class="aktif">İrrasyonel Sayılar</a>
+    <a href="kok2.html">√2</a>
+    <a href="pi.html">π</a>
+    <a href="e.html">e</a>
+    <a href="altin.html">Altın Oran</a>
+  </nav>
+
+  <main>
+    <h2>İrrasyonel Sayılar</h2>
+    <p>İrrasyonel sayılar kesir olarak yazılamayan sayılardır. Bu sayfanın ön yüzünde ortaya çıkışı ve temel özellikleri, arka yüzünde örnekler var. Yüzü alttaki düğmeyle çevirebilirsin.</p>
+
+    <div class="yuzler">
+      <input type="radio" name="yuz-irr" id="on-irr" class="r-on" checked>
+      <input type="radio" name="yuz-irr" id="arka-irr" class="r-arka">
+
+      <section class="on">
+
+    <h2>Ortaya Çıkışı</h2>
+    <p>İki tam sayının oranı olarak yazılabilen sayılara rasyonel sayı denir. Kesir olarak yazılamayan sayılara ise <strong>irrasyonel sayı</strong> denir.</p>
+    <p>Hikâye Pisagorcularla başlar. Onlar her büyüklüğün tam sayıların oranıyla ifade edilebileceğini düşünüyordu. Kenarı 1 olan bir karenin köşegeni bu düşünceyi çürüttü: Köşegenin uzunluğu √2'dir ve hiçbir kesirle yazılamaz. İki uzunluğun hiçbir ortak ölçüsünün bulunmamasına "ölçülemezlik" denir. Ayrıntılar için <a href="kok2.html">√2 sayfasına</a> bak.</p>
+    <p>Eski Yunanlılar bu büyüklükleri sayı olarak değil, birbiriyle ölçülemeyen uzunluklar olarak ele aldı. Plato'nun Theaetetus diyaloğunda, yaklaşık MÖ 400'de Kyrene'li Theodoros'un tam kare olmayan bazı sayıların köklerinin irrasyonel olduğunu gösterdiği anlatılır. Yaklaşık MÖ 300'de Öklid'in Elemanlar kitabı da konuyu geometri diliyle işledi. İrrasyonel sayıların sağlam bir temele oturması ise 19. yüzyılda oldu: Dedekind 1872 civarında gerçek sayıları rasyonel sayılar üzerinden tanımladı.</p>
+
+    <figure>
+      <img src="sayi-dogrusu.svg" alt="0 ile 2 arasındaki sayı doğrusunda 7/5 (1,4), kök 2 (yaklaşık 1,4142) ve 3/2 (1,5) noktaları işaretli. Kök 2, 7/5 ile 3/2 arasında bir noktadır.">
+      <figcaption><strong>Şekil 2.</strong> Sayı doğrusunda √2 (yaklaşık 1,4142), 7/5 (1,4) ile 3/2 (1,5) arasındadır. Her kesir √2'ye biraz yaklaşabilir ama hiçbiri tam olarak √2'ye eşit olamaz.</figcaption>
+    </figure>
+
+    <h2>Temel Özellikleri</h2>
+    <ul>
+      <li>Ondalık yazılışı hiç bitmez ve hiçbir zaman kendini tekrar etmez. Rasyonel sayılarda ise ondalık yazılış ya biter ya da tekrar eder.</li>
+      <li>Rasyonel bir sayıyla irrasyonel bir sayının toplamı irrasyoneldir. Örneğin 1 + √2.</li>
+      <li>Sıfırdan farklı bir rasyonel sayıyla irrasyonel bir sayının çarpımı irrasyoneldir. Örneğin 3√2.</li>
+      <li>İki irrasyonel sayının toplamı veya çarpımı rasyonel olabilir. Örneğin √2 + (−√2) = 0 ve √2 × √2 = 2.</li>
+      <li>İki sayı arasında her zaman hem bir rasyonel hem de bir irrasyonel sayı vardır.</li>
+      <li>Cantor 1874'te rasyonel sayıların tek tek sıralanabildiğini, gerçek sayıların ise sıralanamayacağını gösterdi. Bu yüzden gerçek sayıların büyük çoğunluğu irrasyoneldir.</li>
+      <li>Tam sayı katsayılı bir polinom denkleminin çözümü olan irrasyonel sayılara <strong>cebirsel</strong>, olamayanlara <strong>aşkın</strong> sayı denir.</li>
+    </ul>
+
+      </section>
+
+      <section class="arka">
+        <h2>Örnekler</h2>
+        <p>Sitede anlatılan irrasyonel sayılar bir arada. Bir sayıya dokunarak kendi sayfasına geçebilirsin.</p>
+    <table>
+      <tr>
+        <th>Sayı</th>
+        <th>Değeri</th>
+        <th>Nereden çıkar?</th>
+        <th>Türü</th>
+      </tr>
+      <tr>
+        <td><a href="kok2.html">√2</a></td>
+        <td>1,41421356...</td>
+        <td>Karenin köşegeni. Bulunan ilk irrasyonel sayı</td>
+        <td>Cebirsel</td>
+      </tr>
+      <tr>
+        <td><a href="pi.html">π</a></td>
+        <td>3,14159265...</td>
+        <td>Dairenin çevresinin çapına oranı</td>
+        <td>Aşkın</td>
+      </tr>
+      <tr>
+        <td><a href="e.html">e</a></td>
+        <td>2,71828182...</td>
+        <td>Sürekli büyüme ve bileşik faiz</td>
+        <td>Aşkın</td>
+      </tr>
+      <tr>
+        <td><a href="altin.html">φ (altın oran)</a></td>
+        <td>1,61803398...</td>
+        <td>Doğru parçasının "dış ve orta oran" ile bölünmesi</td>
+        <td>Cebirsel</td>
+      </tr>
+    </table>
+
+    <div class="bilgi">
+      <p><strong>Cebirsel mi, aşkın mı?</strong> Tam sayı katsayılı bir polinom denkleminin çözümü olan sayılara cebirsel, olamayanlara aşkın denir. √2 ve φ cebirseldir. π ve e aşkındır.</p>
+    </div>
+      </section>
+      <label class="sayfa-cevir cevir-ornek" for="arka-irr" aria-label="Örnekler yüzüne geç"></label>
+      <label class="sayfa-cevir cevir-kesif" for="on-irr" aria-label="Keşif yüzüne geç"></label>
+    </div>
+
+    <details class="kaynakca">
+      <summary>Kaynaklar</summary>
+      <p> Scientific American, "How a Secret Society Discovered Irrational Numbers"; Wikipedia, "Hippasus"; Brilliant.org, "History of Irrational Numbers"; MacTutor History of Mathematics, "A history of Pi" ve "The number e".</p>
+    </details>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 İrrasyonel Sayılar | Web Teknolojileri Dönem Ödevi</p>
+    <p><a href="iletisim.html">İletişim</a></p>
+  </footer>
+
+  <div class="alt-menu">
+    <details>
+      <summary>Menü</summary>
+      <div class="liste">
+        <a href="index.html">Ana sayfa</a>
+        <a href="irrasyonel.html">İrrasyonel sayılar</a>
+        <div class="hizli">
+          <a href="pi.html">π</a>
+          <a href="e.html">e</a>
+          <a href="kok2.html">√2</a>
+          <a href="altin.html">Altın Oran</a>
+        </div>
+      </div>
+    </details>
+  </div>
+
+</body>
+</html>
